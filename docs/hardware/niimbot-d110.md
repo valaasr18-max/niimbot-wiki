@@ -1,5 +1,5 @@
 # NIIMBOT D110
-
+rollos termicos genericos
 ![d110](files/d110/d110.jpg)
 
 
